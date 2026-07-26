@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kalana Chinthaka | Professional Portfolio</title>
 <meta name="description" content="Professional portfolio of Kalana Chinthaka, MSc Computing student and aspiring Software Engineer.">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header>
     <h1>Kalana Chinthaka</h1>
-    <p>Graduate Software Engineer</p>
+    <p>Software Engineer &middot; Android &amp; Embedded Systems</p>
 </header>
 
 <nav>
@@ -20,7 +21,6 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#achievements">Achievements</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
@@ -31,12 +31,15 @@
         <h2>About Me</h2>
         <img src="images/profile.png" alt="Professional photograph of Kalana Chinthaka" width="200" height="200">
         <p>
-            I am currently studying MSc in Software Engineering with a strong interest in Web and mobile application Development,
-            Cloud Computing etc.
+            I'm a Software Engineer pursuing an MSc in Software Engineering, with hands-on experience
+            building Android applications and embedded/robotics software for automotive and industrial
+            systems. I enjoy working across the stack &ndash; from mobile interfaces to the services and
+            cloud infrastructure behind them.
         </p>
         <p>
-            My career objective is to become a Full-Stack Software Engineer capable of
-            developing scalable applications.
+            My objective is to grow into a Full-Stack Software Engineer who designs and ships
+            scalable, reliable applications, and to keep deepening my knowledge of cloud platforms
+            such as AWS along the way.
         </p>
     </section>
 
@@ -88,16 +91,43 @@
 
     <section id="projects">
         <h2>Projects</h2>
+        <p>A selection of professional projects spanning automotive infotainment and industrial robotics.</p>
 
-        <article>
-            <h3>Honda car Navigation System</h3>
-            <p> Android application development for Google Maps, ETC and other background services</p>
-        </article>
+        <div class="project-grid">
+            <article class="project-card">
+                <img src="images/project-navigation.svg" alt="Illustration of an in-car navigation map with a route pin" class="project-image">
+                <div class="project-body">
+                    <h3>Honda Car Navigation System</h3>
+                    <p>
+                        Contributed to an in-vehicle navigation platform for Honda, building Android
+                        components that power live Google Maps routing, Electronic Toll Collection (ETC)
+                        integration, and other background infotainment services.
+                    </p>
+                    <ul class="tech-tags">
+                        <li>Android</li>
+                        <li>Java</li>
+                        <li>Google Maps API</li>
+                    </ul>
+                </div>
+            </article>
 
-        <article>
-            <h3>Robot Arm Management System</h3>
-            <p>Developed using ROS, Python, C++ to manage robot arms to pick and put boxes on to a product line.</p>
-        </article>
+            <article class="project-card">
+                <img src="images/project-robotarm.svg" alt="Illustration of a robotic arm placing a box on a conveyor belt" class="project-image">
+                <div class="project-body">
+                    <h3>Robot Arm Management System</h3>
+                    <p>
+                        Built control software that coordinates a robotic arm to pick, place and sort
+                        boxes along a production line, improving throughput and reducing manual handling
+                        on the shop floor.
+                    </p>
+                    <ul class="tech-tags">
+                        <li>ROS</li>
+                        <li>Python</li>
+                        <li>C++</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
     </section>
 
     <section id="experience">
@@ -105,30 +135,42 @@
 
         <article>
             <h3>Software Engineer</h3>
-            <p><strong>ABC Technologies</strong></p>
-            <p>January 2026 &ndash; Current</p>
+            <p><strong>Technopro Engineering Corporation</strong></p>
+            <p>January 2020 &ndash; Current</p>
+            <p>Developed and manually tested software across a range of embedded and mobile projects, including:</p>
             <ul>
-                <li>Developed responsive web pages using HTML5 and CSS3.</li>
-                <li>Worked with Git and GitHub.</li>
-                <li>Participated in Agile sprint meetings.</li>
+                <li>Honda Car Navigation System</li>
+                <li>Robot Arm Management System</li>
+                <li>Rescue Robot Development</li>
+                <li>Smart watch health application for patients</li>
+                <li>Daikin remote controller development</li>
             </ul>
+            <p>Collaborated using Git and Gerrit for code review, and participated in regular team meetings.</p>
         </article>
-    </section>
-
-    <section id="achievements">
-        <h2>Achievements</h2>
-        <ul>
-            <li>Dean's List (2025)</li>
-            <li>Winner &ndash; University Hackathon</li>
-            <li>Presented research at Computing Conference</li>
-        </ul>
     </section>
 
     <section id="contact">
         <h2>Contact</h2>
-        <p>Email: <a href="mailto:kalanachinthaka.pro@gmail.com">kalanachinthaka.pro@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/kalanachinthaka">github.com/kalanachinthaka</a></p>
-        <p>LinkedIn: <a href="https://linkedin.com/in/kalanachinthaka">linkedin.com/in/kalanachinthaka</a></p>
+        <ul class="contact-list">
+            <li>
+                <span class="icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M2 6l10 7 10-7"></path></svg>
+                </span>
+                <a href="mailto:kalanachinthaka.pro@gmail.com">kalanachinthaka.pro@gmail.com</a>
+            </li>
+            <li>
+                <span class="icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.94 3.2 9.13 7.65 10.61.56.1.76-.24.76-.54 0-.27-.01-1.16-.02-2.11-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .93-.3 3.05 1.15a10.6 10.6 0 0 1 5.56 0c2.12-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.24-5.11 5.52.4.35.76 1.03.76 2.08 0 1.5-.01 2.71-.01 3.08 0 .3.2.65.77.54A11.03 11.03 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5z"></path></svg>
+                </span>
+                <a href="https://github.com/kalanachinthaka">github.com/kalanachinthaka</a>
+            </li>
+            <li>
+                <span class="icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg>
+                </span>
+                <a href="https://linkedin.com/in/kalanachinthaka">linkedin.com/in/kalanachinthaka</a>
+            </li>
+        </ul>
     </section>
 
 </main>

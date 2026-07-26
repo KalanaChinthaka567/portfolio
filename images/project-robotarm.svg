@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyArm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#33415c"/>
+      <stop offset="100%" stop-color="#16203a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#skyArm)"/>
+
+  <!-- conveyor belt -->
+  <rect x="0" y="190" width="400" height="30" fill="#0f1626"/>
+  <g fill="#2c3a5e">
+    <rect x="20" y="190" width="18" height="30"/>
+    <rect x="70" y="190" width="18" height="30"/>
+    <rect x="120" y="190" width="18" height="30"/>
+    <rect x="260" y="190" width="18" height="30"/>
+    <rect x="320" y="190" width="18" height="30"/>
+    <rect x="370" y="190" width="18" height="30"/>
+  </g>
+
+  <!-- boxes -->
+  <rect x="60" y="160" width="40" height="30" rx="3" fill="#ff8a3d"/>
+  <rect x="290" y="160" width="40" height="30" rx="3" fill="#ffb168"/>
+
+  <!-- robot arm base -->
+  <rect x="165" y="180" width="70" height="20" rx="4" fill="#e6e9f2"/>
+  <circle cx="200" cy="180" r="14" fill="#2450c7"/>
+
+  <!-- arm segments -->
+  <g stroke="#2450c7" stroke-width="14" stroke-linecap="round" fill="none">
+    <line x1="200" y1="180" x2="200" y2="120"/>
+    <line x1="200" y1="120" x2="140" y2="90"/>
+  </g>
+  <circle cx="200" cy="120" r="9" fill="#ffffff"/>
+
+  <!-- gripper -->
+  <g transform="translate(140,90)">
+    <path d="M0 0 L-14 -18 M0 0 L14 -18" stroke="#ff8a3d" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="7" fill="#ffffff"/>
+  </g>
+</svg>

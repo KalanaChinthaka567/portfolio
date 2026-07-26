@@ -1,0 +1,251 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #222;
+    line-height: 1.6;
+    background-color: #eef1f7;
+    background-image:
+        radial-gradient(circle at 12% 8%, rgba(36, 80, 199, 0.10), transparent 42%),
+        radial-gradient(circle at 88% 0%, rgba(255, 138, 61, 0.10), transparent 40%),
+        radial-gradient(circle at 50% 100%, rgba(31, 42, 68, 0.08), transparent 55%);
+    background-attachment: fixed;
+}
+
+header {
+    background: linear-gradient(135deg, #1f2a44 0%, #2c3a5e 55%, #2450c7 130%);
+    color: #fff;
+    text-align: center;
+    padding: 3.5rem 1rem 2.5rem;
+}
+
+header h1 {
+    margin: 0 0 0.25rem;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #c9d2e8;
+}
+
+nav {
+    background: #16203a;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.9rem 1.1rem;
+    color: #e6e9f2;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+nav a:hover,
+nav a:focus {
+    background: #2c3a5e;
+    color: #fff;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 2rem;
+}
+
+section {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.75rem 2rem;
+    margin: 1.5rem 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    margin-top: 0;
+    color: #1f2a44;
+    border-bottom: 2px solid #e0e4ee;
+    padding-bottom: 0.5rem;
+}
+
+section h3 {
+    color: #33415c;
+    margin-bottom: 0.4rem;
+}
+
+#about img {
+    display: block;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    object-fit: cover;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid #e0e4ee;
+}
+
+th {
+    background: #f0f2f8;
+    color: #1f2a44;
+}
+
+ul {
+    padding-left: 1.3rem;
+}
+
+article {
+    border-left: 3px solid #1f2a44;
+    padding-left: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+article:last-child {
+    margin-bottom: 0;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.25rem;
+}
+
+.project-card {
+    border-left: none;
+    padding-left: 0;
+    margin-bottom: 0;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(22, 32, 58, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(22, 32, 58, 0.16);
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background: #1f2a44;
+}
+
+.project-body {
+    padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.project-body h3 {
+    margin-top: 0;
+}
+
+.tech-tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0;
+    margin: 1rem 0 0;
+}
+
+.tech-tags li {
+    background: #eef1f9;
+    color: #1f2a44;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+}
+
+a {
+    color: #2450c7;
+}
+
+.contact-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.contact-list .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #eef1f9;
+    color: #1f2a44;
+}
+
+.contact-list a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-list a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #16203a;
+    color: #c9d2e8;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+footer p {
+    margin: 0.2rem 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 2rem 1rem 1.5rem;
+    }
+
+    section {
+        padding: 1.25rem 1.25rem;
+    }
+}
